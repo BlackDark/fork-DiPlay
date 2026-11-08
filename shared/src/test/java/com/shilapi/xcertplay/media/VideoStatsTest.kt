@@ -41,7 +41,7 @@ class VideoStatsTest {
         val line = window(100) { index -> 8L + index % 4 * 5 }!!
         assertEquals(
             "video stats stream=111 rx=20.0fps shown=0.0fps maxGap=50ms kbps=160 recoveries=0 " +
-                "touch2frame avg=-1ms max=0ms n=0 touchSendMax=0ms senderLag min=0ms max=15ms",
+                "touch2frame avg=-1ms max=0ms n=0 touch2output avg=-1ms max=0ms n=0 touchSendMax=0ms senderLag min=0ms max=15ms",
             line,
         )
     }
