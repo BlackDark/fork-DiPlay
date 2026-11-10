@@ -1151,4 +1151,17 @@
     <string name="settings_cluster_song_worker_hint">更新のたびに書き込みプロセスを起動する代わりに、ADB で 1 つのプロセスを動かし続け、音楽ソース ID を車両自身のソフトウェアから取得します。音楽カードが更新されない場合に試し、すでに動作している場合はオフのままにしてください。変更はすぐに反映されます。</string>
     <string name="settings_ambient_short_beats">短いビートを保持</string>
     <string name="settings_ambient_short_beats_description">ライトの 2 回の更新の間に入った短いビートもライトに反映されます。ライトの点滅が増えることがあります。保存後に反映されます。</string>
+    <string name="settings_broadcast_title">ブロードキャストアクション（実験的機能）</string>
+    <string name="settings_broadcast_description">DiPlay の実行中に有効なアクションを受信すると DiPlay を開きます。他のアプリがブロードキャストを偽装できるため、信頼できるアクションのみを設定してください。 大文字と小文字を区別して完全一致します。 データを含むブロードキャストでは URI スキームと MIME タイプの一方または両方を入力します。データのないものにも一致します。 Intent カテゴリを含むブロードキャストには対応していません。データフィルタを変更するには、アクションを削除して追加し直してください。</string>
+    <string name="settings_broadcast_enable">ブロードキャストアクションを有効化</string>
+    <string name="settings_broadcast_add">アクションを追加</string>
+    <string name="settings_broadcast_remove">%1$s を削除</string>
+    <string name="settings_broadcast_invalid">制御文字を含まない 1024 文字以内のアクションを入力してください。大文字と小文字を区別して完全一致します。</string>
+    <string name="settings_broadcast_duplicate">このアクションは追加済みです。</string>
+    <string name="settings_broadcast_scheme">URI スキーム（任意）</string>
+    <string name="settings_broadcast_mime">MIME タイプ（任意）</string>
+    <string name="settings_broadcast_scheme_value">スキーム: %1$s</string>
+    <string name="settings_broadcast_mime_value">MIME タイプ: %1$s</string>
+    <string name="settings_broadcast_invalid_scheme">小文字の英数字、+、-、. を使った URI スキームを入力してください。</string>
+    <string name="settings_broadcast_invalid_mime">text/plain や */* などの小文字の MIME タイプを入力してください。</string>
 </resources>
