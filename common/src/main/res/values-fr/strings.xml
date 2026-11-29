@@ -1146,4 +1146,19 @@
     <string name="settings_cluster_song_worker_hint">Garde un seul processus d’écriture actif via ADB au lieu d’en lancer un à chaque mise à jour, et prend l’identifiant de la source musicale dans le logiciel de la voiture. Essayez-le si la fiche musique ne se met pas à jour ; laissez-le désactivé si elle fonctionne déjà. S’applique immédiatement.</string>
     <string name="settings_ambient_short_beats">Garder les battements courts</string>
     <string name="settings_ambient_short_beats_description">Un battement qui tombe entre deux mises à jour des lampes leur parvient quand même. Les lampes peuvent pulser plus souvent. Les changements s’appliquent après l’enregistrement.</string>
+    <string name="settings_broadcast_title">Actions diffusées (expérimental)</string>
+    <string name="settings_broadcast_description">Ouvre DiPlay lorsqu’une action activée est reçue pendant que DiPlay fonctionne. D’autres applications peuvent usurper des diffusions ; ne configurez que des chaînes d’action fiables. La correspondance est exacte et sensible à la casse. Pour les diffusions avec données, saisissez leur schéma d’URI et/ou leur type MIME. Les diffusions sans données correspondent aussi. Les diffusions avec catégories d’intent ne sont pas prises en charge. Supprimez puis rajoutez une action pour changer son filtre de données.</string>
+    <string name="settings_broadcast_enable">Activer les actions diffusées</string>
+    <string name="settings_broadcast_add">Ajouter une action</string>
+    <string name="settings_broadcast_remove">Supprimer %1$s</string>
+    <string name="settings_broadcast_invalid">Saisissez une action de 1024 caractères maximum, sans caractères de contrôle. La correspondance est exacte et sensible à la casse.</string>
+    <string name="settings_broadcast_duplicate">Cette action est déjà ajoutée.</string>
+    <string name="settings_broadcast_scheme">Schéma d’URI facultatif</string>
+    <string name="settings_broadcast_mime">Type MIME facultatif</string>
+    <string name="settings_broadcast_scheme_value">Schéma : %1$s</string>
+    <string name="settings_broadcast_mime_value">Type MIME : %1$s</string>
+    <string name="settings_broadcast_invalid_scheme">Utilisez un schéma d’URI en minuscules (lettres, chiffres, +, - ou .).</string>
+    <string name="settings_broadcast_invalid_mime">Utilisez un type MIME en minuscules, par exemple text/plain ou */*.</string>
+    <string name="settings_hevc_color_correction">Correction des couleurs HEVC (expérimental)</string>
+    <string name="settings_hevc_color_correction_description">Ajuste les couleurs sur certains autoradios lorsque la vidéo HEVC paraît trop claire ou saturée. S’applique immédiatement si possible, avec Sortie vidéo directe et Vidéo fluide désactivées. Peut ne pas fonctionner sur certains appareils et peut aggraver les couleurs.</string>
 </resources>
