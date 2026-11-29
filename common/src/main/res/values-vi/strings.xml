@@ -1114,4 +1114,19 @@
     <string name="settings_wifi_direct_unavailable">Không khả dụng</string>
     <string name="settings_wifi_direct_unsupported_help">Trong «Thiết lập kết nối», chọn «Điểm phát sóng tích hợp của xe» hoặc «Wi-Fi có sẵn / Cùng mạng LAN», rồi thử lại.</string>
     <string name="wired_teardown_pending">Vẫn đang dọn dẹp kết nối USB. Hãy rút iPhone, chờ một lát rồi nhấn “%1$s”.</string>
+    <string name="settings_broadcast_title">Hành động phát sóng (thử nghiệm)</string>
+    <string name="settings_broadcast_description">Mở DiPlay khi nhận được một hành động đã bật trong lúc DiPlay đang chạy. Ứng dụng khác có thể giả mạo phát sóng; chỉ cấu hình những chuỗi hành động tin cậy. Việc khớp là chính xác và phân biệt chữ hoa chữ thường. Với phát sóng có dữ liệu, hãy nhập scheme URI và/hoặc kiểu MIME của nó. Phát sóng không có dữ liệu cũng khớp. Không hỗ trợ phát sóng có category của intent. Xóa rồi thêm lại hành động để đổi bộ lọc dữ liệu.</string>
+    <string name="settings_broadcast_enable">Bật hành động phát sóng</string>
+    <string name="settings_broadcast_add">Thêm hành động</string>
+    <string name="settings_broadcast_remove">Xóa %1$s</string>
+    <string name="settings_broadcast_invalid">Nhập hành động tối đa 1024 ký tự, không có ký tự điều khiển. Việc khớp là chính xác và phân biệt chữ hoa chữ thường.</string>
+    <string name="settings_broadcast_duplicate">Hành động này đã được thêm.</string>
+    <string name="settings_broadcast_scheme">Scheme URI tùy chọn</string>
+    <string name="settings_broadcast_mime">Kiểu MIME tùy chọn</string>
+    <string name="settings_broadcast_scheme_value">Scheme: %1$s</string>
+    <string name="settings_broadcast_mime_value">Kiểu MIME: %1$s</string>
+    <string name="settings_broadcast_invalid_scheme">Dùng scheme URI viết thường (chữ cái, chữ số, +, - hoặc .).</string>
+    <string name="settings_broadcast_invalid_mime">Dùng kiểu MIME viết thường như text/plain hoặc */*.</string>
+    <string name="settings_hevc_color_correction">Hiệu chỉnh màu HEVC (thử nghiệm)</string>
+    <string name="settings_hevc_color_correction_description">Điều chỉnh màu trên một số hệ thống giải trí khi video HEVC trông quá sáng hoặc quá bão hòa. Áp dụng ngay khi được hỗ trợ, với Xuất video trực tiếp và Video mượt đã tắt. Có thể không hoạt động trên một số thiết bị và có thể làm màu tệ hơn.</string>
 </resources>

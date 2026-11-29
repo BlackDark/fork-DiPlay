@@ -1111,4 +1111,19 @@
     <string name="settings_wifi_direct_unavailable">Não disponível</string>
     <string name="settings_wifi_direct_unsupported_help">Escolha Hotspot interno do carro ou Wi-Fi existente / Mesma LAN em Configuração de conexão e tente de novo.</string>
     <string name="wired_teardown_pending">A limpeza do USB ainda está em andamento. Desconecte o iPhone, aguarde e toque em %1$s.</string>
+    <string name="settings_broadcast_title">Ações de broadcast (experimental)</string>
+    <string name="settings_broadcast_description">Abre o DiPlay quando uma ação ativada é recebida enquanto o DiPlay está em execução. Outros aplicativos podem forjar broadcasts; configure apenas strings de ação confiáveis. A correspondência é exata e diferencia maiúsculas de minúsculas. Para broadcasts com dados, informe o esquema de URI e/ou o tipo MIME. Broadcasts sem dados também correspondem. Broadcasts com categorias de intent não são suportados. Remova e adicione novamente uma ação para alterar o filtro de dados.</string>
+    <string name="settings_broadcast_enable">Ativar ações de broadcast</string>
+    <string name="settings_broadcast_add">Adicionar ação</string>
+    <string name="settings_broadcast_remove">Remover %1$s</string>
+    <string name="settings_broadcast_invalid">Informe uma ação de até 1024 caracteres, sem caracteres de controle. A correspondência é exata e diferencia maiúsculas de minúsculas.</string>
+    <string name="settings_broadcast_duplicate">Esta ação já foi adicionada.</string>
+    <string name="settings_broadcast_scheme">Esquema de URI opcional</string>
+    <string name="settings_broadcast_mime">Tipo MIME opcional</string>
+    <string name="settings_broadcast_scheme_value">Esquema: %1$s</string>
+    <string name="settings_broadcast_mime_value">Tipo MIME: %1$s</string>
+    <string name="settings_broadcast_invalid_scheme">Use um esquema de URI em minúsculas (letras, dígitos, +, - ou .).</string>
+    <string name="settings_broadcast_invalid_mime">Use um tipo MIME em minúsculas, como text/plain ou */*.</string>
+    <string name="settings_hevc_color_correction">Correção de cor HEVC (experimental)</string>
+    <string name="settings_hevc_color_correction_description">Ajusta as cores em algumas centrais quando o vídeo HEVC parece claro ou saturado demais. Aplica na hora quando houver suporte, com Saída de vídeo direta e Vídeo suave desativados. Pode não funcionar em alguns aparelhos e pode piorar as cores.</string>
 </resources>
