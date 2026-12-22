@@ -18,7 +18,7 @@ class VideoStatsTouchLatencyTest {
         nowNs += 10_000_000L
         stats.onReceived(1_000)
         nowNs += 20_000_000L
-        stats.onRendered()
+        stats.onRendered(dueNanos = nowNs)
         nowNs = 6_000_000_000L
 
         val line = stats.logIfDue() ?: error("the five-second statistics window should be ready")
